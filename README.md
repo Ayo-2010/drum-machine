@@ -2,6 +2,14 @@
 
 Eight drum pads that synthesise their sound in the browser, with keyboard controls and a volume slider.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Kick, snare, hi-hat, clap, tom, rim, cowbell and crash
